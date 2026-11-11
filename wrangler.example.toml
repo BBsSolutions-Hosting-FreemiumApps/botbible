@@ -7,7 +7,7 @@ workers_dev = false
 routes = [ { pattern = "studiebot.bbss.pro", custom_domain = true } ]   # zone: [ZONE-NAAM] (bbss.pro)
 
 [[kv_namespaces]]
-binding = "DATA"          # bestaande namespace elohim-studiebijbel-data, alleen lezen
+binding = "DATA"          # nieuwe namespace studiebot-data (v9-data), alleen lezen; elohim-studiebijbel-data wordt niet gebruikt
 id = "[DATA-KV-ID]"
 
 [[kv_namespaces]]

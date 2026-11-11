@@ -9,7 +9,7 @@ Dit is één Cloudflare Worker (`studiebot`) met:
 - **de vraagpagina** `/vraag`: een bezoeker stelt een vraag (max. 500 tekens, met Turnstile). De Worker stuurt die door naar de vraagbot (022e) en toont het antwoord als platte tekst.
 - **de API** `/api/vraag` en `/api/antwoord`, op dezelfde host (same-origin, geen CORS).
 
-De HTML/CSS/JS zit ingebouwd in `dist/worker.js` (deploy via API-upload, zonder static assets). De bijbeldata (ca. 10 MB) staat in de bestaande KV `elohim-studiebijbel-data` (binding `DATA`, sleutels `v9/...`) en wordt alleen gelezen.
+De HTML/CSS/JS zit ingebouwd in `dist/worker.js` (deploy via API-upload, zonder static assets). De bijbeldata (ca. 10 MB) komt in een nieuwe KV-namespace `studiebot-data` (binding `DATA`, sleutels `v9/...`) en wordt alleen gelezen. De oude namespace `elohim-studiebijbel-data` wordt door deze Worker niet gebruikt en hoeft niet te worden aangeraakt.
 
 **Status: testversie. Niets is gedeployed.**
 
@@ -49,13 +49,14 @@ Screenshots komen in `screenshots/`.
 De volledige uitleg met de exacte upload-metadata staat in [docs/deploy.md](docs/deploy.md). In het kort:
 1. `npm ci && npm test`
 2. Maak de KV-namespace voor vragen aan → `[VRAGEN-KV-ID]`.
-3. `npm run kv-bulk` en upload `kv-upload/data-v9-bulk.json` naar KV `DATA` (`[DATA-KV-ID]`) via de bulk-API. Dit voegt sleutels `v9/...` toe en raakt bestaande sleutels niet aan.
-4. Upload `dist/worker.js` als Worker **`studiebot`** (`main_module: worker.js`, `compatibility_date: [COMPATIBILITY-DATUM]`, bindings zie docs/deploy.md). De oude Worker `elohim-studiebijbel` blijft onaangeroerd.
-5. Zet de secrets `TURNSTILE_SECRET`, `VRAAGBOT_SENDER_KEY`, `ANTWOORD_SLEUTEL` en `RL_ZOUT`, via de secrets-API of als `secret_text` in de metadata. Met wrangler kan het ook: `wrangler secret put <NAAM>`.
-6. Koppel de custom domain `studiebot.bbss.pro` aan de Worker `studiebot` (zone `[ZONE-NAAM]` = bbss.pro).
-7. Maak de Turnstile-widget voor studiebot.bbss.pro en zet de sitekey als var `TURNSTILE_SITEKEY`.
-8. Geef 022e de antwoord-URL en `[ANTWOORD-SLEUTEL]`, en zet de webhookgegevens in de Worker.
-9. Controleer `/genesis/6#7`, `/vraag` en een testvraag.
+3. Maak de nieuwe KV-namespace `studiebot-data` aan → `[DATA-KV-ID]` (binding `DATA`).
+4. `npm run kv-bulk` en upload `kv-upload/data-v9-bulk.json` via de bulk-API naar `studiebot-data`. `elohim-studiebijbel-data` wordt niet gebruikt en hoeft niet te worden aangeraakt.
+5. Upload `dist/worker.js` als Worker **`studiebot`** (`main_module: worker.js`, `compatibility_date: [COMPATIBILITY-DATUM]`, bindings zie docs/deploy.md). De oude Worker `elohim-studiebijbel` blijft onaangeroerd.
+6. Zet de secrets `TURNSTILE_SECRET`, `VRAAGBOT_SENDER_KEY`, `ANTWOORD_SLEUTEL` en `RL_ZOUT`, via de secrets-API of als `secret_text` in de metadata. Met wrangler kan het ook: `wrangler secret put <NAAM>`.
+7. Koppel de custom domain `studiebot.bbss.pro` aan de Worker `studiebot` (zone `[ZONE-NAAM]` = bbss.pro).
+8. Maak de Turnstile-widget voor studiebot.bbss.pro en zet de sitekey als var `TURNSTILE_SITEKEY`.
+9. Geef 022e de antwoord-URL en `[ANTWOORD-SLEUTEL]`, en zet de webhookgegevens in de Worker.
+10. Controleer `/genesis/6#7`, `/vraag` en een testvraag.
 
 Voor lokaal gebruik met wrangler: `scripts/maak-wrangler.sh [cloudflare.env] [antwoord.env]` maakt een (gitignored) `wrangler.toml` zonder geheimen. Standaard leest het `../geheim/cloudflare.env` en `../geheim/antwoord.env` naast de repo.
 
@@ -69,7 +70,7 @@ Voor lokaal gebruik met wrangler: `scripts/maak-wrangler.sh [cloudflare.env] [an
 Details in [docs/open-plekken.md](docs/open-plekken.md).
 - **Plekhouders**: `[TURNSTILE-SITEKEY]`, `[TURNSTILE-SECRET]`, `[VRAAGBOT-WEBHOOK-URL]`, `[SENDER-KEY-HEADER]`, `[VRAAGBOT-SENDER-KEY]`, `[ANTWOORD-SLEUTEL]`, `[VRAGEN-KV-ID]`, `[DATA-KV-ID]`, `[WORKER-NAAM]` (= `studiebot`), `[COMPATIBILITY-DATUM]`, `[ZONE-NAAM]` (= bbss.pro), `[RL-ZOUT]`, en voor wie deployt `[ACCOUNT-ID]`.
 - **Data**:
-  - v9 staat nog niet in KV `DATA`;
+  - KV `studiebot-data` bestaat nog niet en de v9-data is nog niet geüpload;
   - 8 van de 1494 aantekeningen zijn niet gekoppeld;
   - 365 gecombineerde verskoppen konden niet per vers gesplitst worden;
   - de betekenis van de types [#], [!] en [?] ontbreekt;
@@ -90,7 +91,7 @@ Details in [docs/open-plekken.md](docs/open-plekken.md).
 - Turnstile: widget maken, sitekey (var) en secret zetten.
 - De koppeling met 022e: webhook-URL, header-naam, sender key en antwoord-sleutel.
 - Het domein studiebot.bbss.pro: custom domain aan Worker `studiebot`.
-- De v9-data uploaden naar KV `DATA`.
+- KV `studiebot-data` aanmaken en de v9-data uploaden.
 - De punten onder "Open plekken" hierboven.
 
 **Regels** (zie ook [CLAUDE.md](CLAUDE.md)):

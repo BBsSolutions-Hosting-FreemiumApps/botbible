@@ -31,7 +31,7 @@ De Worker beantwoordt zelf geen vragen. Hij geeft de vraag door aan de vraagbot 
 `vraag.js` vraagt elke 3 s `GET /api/antwoord?id=` en stopt na 3 minuten met een nette melding. Het antwoord wordt met `textContent` getoond, nooit als HTML. Regels die beginnen met `Aantekening van Ben (blok [n]):` worden in een apart kader getoond, nooit als bijbeltekst.
 
 ## KV en TTL
-- `DATA` (bestaande namespace `elohim-studiebijbel-data`): alleen lezen, sleutels `v9/...`. De code bevat geen `put`/`delete` op `DATA`; een test dwingt dat af.
+- `DATA` (nieuwe namespace `studiebot-data`): alleen lezen, sleutels `v9/...`. De oude namespace `elohim-studiebijbel-data` wordt niet gebruikt. De code bevat geen `put`/`delete` op `DATA`; een test dwingt dat af.
 - `VRAGEN_KV`: `v:<uuid>` (vraagstatus en antwoord, TTL 3600) en `rl:vraag:<hash>` (teller, TTL = venster). De Worker bewaart niets blijvend.
 
 ## Turnstile

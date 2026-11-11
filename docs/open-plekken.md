@@ -13,7 +13,7 @@ Alles hieronder moet nog worden ingevuld of beslist voordat de site live kan. Er
 | [VRAAGBOT-SENDER-KEY] | sender key richting 022e | secret `VRAAGBOT_SENDER_KEY` | alleen Cloudflare |
 | [ANTWOORD-SLEUTEL] | Bearer-sleutel waarmee 022e antwoorden post | secret `ANTWOORD_SLEUTEL` | alleen Cloudflare (en bij 022e) |
 | [RL-ZOUT] | willekeurige tekst voor de IP-hash van de rate limit | secret `RL_ZOUT` | alleen Cloudflare |
-| [DATA-KV-ID] | id van de bestaande KV `elohim-studiebijbel-data` | KV-binding `DATA` | upload-metadata |
+| [DATA-KV-ID] | id van de nieuwe KV `studiebot-data` (nog aan te maken) | KV-binding `DATA` | upload-metadata |
 | [VRAGEN-KV-ID] | id van een nieuwe KV voor vragen/antwoorden | KV-binding `VRAGEN_KV` | upload-metadata |
 | [WORKER-NAAM] | gekozen: `studiebot` (nieuw; `elohim-studiebijbel` blijft onaangeroerd) | naam | API-pad en custom domain |
 | [COMPATIBILITY-DATUM] | compatibility_date, bijv. de deploydatum | metadata | upload-metadata |
@@ -21,7 +21,7 @@ Alles hieronder moet nog worden ingevuld of beslist voordat de site live kan. Er
 | [ACCOUNT-ID] | Cloudflare-account-id | id | API-paden (alleen bij degene die deployt) |
 
 ## Data en inhoud
-1. **Bijbeldata v9 staat nog niet in KV.** De Worker leest sleutels `v9/boeken.json`, `v9/zoek.json` en `v9/b/<boek>.json` uit `DATA`. `npm run kv-bulk` maakt het uploadbestand; uploaden (schrijven in de bestaande namespace, naast de bestaande `d2/...`-sleutels) is een aparte stap die Bens OK nodig heeft.
+1. **Bijbeldata v9 staat nog niet in KV.** De Worker leest de sleutels `v9/boeken.json`, `v9/zoek.json` en `v9/b/<boek>.json` uit `DATA`, en dat wordt de nieuwe namespace `studiebot-data`. `npm run kv-bulk` maakt het uploadbestand; aanmaken en uploaden staan in docs/deploy.md (stap 3 en 4). `elohim-studiebijbel-data` wordt niet gebruikt en hoeft niet te worden aangeraakt.
 2. **8 van de 1494 aantekeningen zijn niet gekoppeld**: hun vers staat niet als verskop in `studiebijbel-v9.txt` (zie `data/niet-gekoppeld.txt`). Niets aangevuld.
 3. **365 gecombineerde verskoppen** (bijv. `Genesis 9:12 | Genesis 9:13 | …`) hadden niet evenveel tekstdelen als verzen. De hele tekst staat dan bij het eerste vers; de andere verzen tonen "staat in de bron samen met …". Lijst in `data/niet-gekoppeld.txt`.
 4. **Tussenkoppen** (regels als `(#) …`, `{*} …`, `#…` en tekst na twee lege regels) worden als kop boven het volgende vers getoond. Die indeling is automatisch; laat Ben/Jan een paar hoofdstukken nakijken.
