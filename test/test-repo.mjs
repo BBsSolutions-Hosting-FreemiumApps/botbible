@@ -4,7 +4,7 @@ import { execFileSync } from 'node:child_process'; import { pathToFileURL } from
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const res = []; let fails = 0;
 function check(naam, ok, info = '') { res.push((ok ? 'OK   ' : 'FOUT ') + naam + (info !== '' ? '  (' + info + ')' : '')); if (!ok) fails++; }
-const SKIP = new Set(['node_modules', '.git', 'kv-upload', 'screenshots']);
+const SKIP = new Set(['node_modules', '.git', 'kv-upload', 'screenshots', 'test-uitvoer.txt', 'server.log', 'wrangler.toml', '.dev.vars']); // gitignored uitvoer
 function bestanden(d, rel = '') { let out = []; for (const e of fs.readdirSync(path.join(d, rel), { withFileTypes: true })) { if (SKIP.has(e.name)) continue; const r = path.join(rel, e.name); if (e.isDirectory()) out = out.concat(bestanden(d, r)); else out.push(r); } return out; }
 const alle = bestanden(ROOT);
 const tekst = alle.filter((f) => /\.(m?js|json|md|html|css|toml|sh|txt|example)$|^\.gitignore$|\.dev\.vars\.example$/.test(f) && f !== 'test/test-repo.mjs');
