@@ -1,7 +1,7 @@
 /* Vraagpagina – Elohim YHWH Studiebijbel 2026 (testversie). Geen trackers, geen externe libs. */
 (function () {
   'use strict';
-  var MAX = 500, POLL_MS = 3000, STOP_MS = 3 * 60 * 1000;
+  var MAX = 500, POLL_MS = 3000, STOP_MS = 10 * 60 * 1000;
   var NOTE_RE = /^Aantekening van Ben \(blok \[?(\d+)\]?\):\s?(.*)$/;
   function $(id) { return document.getElementById(id); }
   var form = $('vraagForm'), veld = $('vraagVeld'), teller = $('teller'), knop = $('vraagKnop');

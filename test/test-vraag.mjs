@@ -52,6 +52,9 @@ r = await post('/api/antwoord', { id, antwoord: 'y'.repeat(4001) }, { Authorizat
 r = await fetch(B + '/api/antwoord?id=' + crypto.randomUUID()); check('GET onbekend id -> 404', r.status === 404, r.status);
 r = await fetch(B + '/api/antwoord?id=../../x'); check('GET ongeldig id -> 404', r.status === 404, r.status);
 r = await fetch(B + '/api/vraag'); check('GET /api/vraag -> 405', r.status === 405, r.status);
+// 10 min pollen (elke 3 s = 200 GET's) mag niet door de rate limit geblokkeerd worden
+{ const codes = new Set(); for (let i = 0; i < 210; i++) { const x = await fetch(B + '/api/antwoord?id=' + id, { headers: { 'X-Test-IP': '10.0.0.77' } }); codes.add(x.status); }
+  check("210 GET's /api/antwoord van één bezoeker (10 min pollen) zonder 429", !codes.has(429), [...codes].join(',')); }
 // rate limit
 const codes = [];
 for (let i = 0; i < 6; i++) { r = await post('/api/vraag', { vraag: 'Rate-limit-test ' + i + ' [NIET-ANTWOORDEN]', token: 'T' }, { 'X-Test-IP': '10.0.0.99' }); codes.push(r.status); }
@@ -110,15 +113,21 @@ for (const [naam, w, mob, ip] of [['mobiel', 390, true, '10.1.0.1'], ['desktop',
   const iv = t.slice(1).map((x, i) => x - t[i]);
   check('pollt elke ~3 s', t.length >= 4 && iv.every((x) => x > 2900 && x < 3400), t.length + ' polls in 10 s, intervallen ' + iv.join('/') + ' ms');
   await ctx.close(); }
-// stoppen na ~3 min (nepklok)
+// stoppen na ~10 min (nepklok), niet al na 3 min
 { const { ctx, p } = await pagina(390, '10.1.0.5', true);
   await p.clock.install();
   await p.goto(B + '/vraag'); await p.fill('#vraagVeld', 'Tijdtest [NIET-ANTWOORDEN]'); await p.click('#vraagKnop');
   await p.waitForFunction(() => document.getElementById('status').textContent.includes('opgezocht'));
   let polls = 0; p.on('request', (q) => { if (q.url().includes('/api/antwoord?id=')) polls++; });
-  for (let i = 0; i < 3; i++) { await p.clock.fastForward('01:05'); await sleep(400); await p.clock.runFor(3100); await sleep(400); }
+  const stap = async () => { await p.clock.fastForward('01:05'); await sleep(400); await p.clock.runFor(3100); await sleep(400); };
+  for (let i = 0; i < 4; i++) await stap();   // ~4,5 min
+  const st4 = await p.textContent('#status'); const polls4 = polls;
+  check('stopt NIET al na 3-4 min (blijft opzoeken en pollen)', st4.includes('opgezocht') && polls4 >= 4, st4 + ', ' + polls4 + ' polls');
+  for (let i = 0; i < 4; i++) await stap();   // ~9 min
+  check('stopt nog niet rond 9 min', (await p.textContent('#status')).includes('opgezocht'));
+  for (let i = 0; i < 2; i++) await stap();   // ~11 min
   const st = await p.textContent('#status');
-  check('stopt na ~3 min met nette melding', st.startsWith('Het lukt nu niet'), st);
+  check('stopt na ~10 min met nette melding', st.startsWith('Het lukt nu niet'), st);
   const voor = polls; await p.clock.runFor(30000); await sleep(500);
   check('na stoppen geen polls meer', polls === voor, (polls - voor) + ' extra');
   await ctx.close(); }

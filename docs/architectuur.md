@@ -8,7 +8,7 @@ browser ──► Worker "studiebot" (studiebot.bbss.pro, custom domain)
              ├─ /data/boeken.json | zoek.json | b/<boek>.json  → KV DATA, sleutel v9/… (alleen lezen, Cache-API)
              ├─ POST /api/vraag            → Turnstile → KV VRAGEN_KV {status:'wacht'} → POST naar 022e
              ├─ POST /api/antwoord         ◄── 022e (Bearer) → KV {status:'klaar', antwoord}
-             └─ GET  /api/antwoord?id=     ◄── browser pollt elke 3 s, stopt na 3 min
+             └─ GET  /api/antwoord?id=     ◄── browser pollt elke 3 s, stopt na 10 min
 ```
 
 ## Worker als relay
@@ -28,7 +28,7 @@ De Worker beantwoordt zelf geen vragen. Hij geeft de vraag door aan de vraagbot 
 - `GET ?id=`: `{"status"}` of `{"status":"klaar","antwoord"}`; onbekend of verlopen id 404.
 
 ## Polling
-`vraag.js` vraagt elke 3 s `GET /api/antwoord?id=` en stopt na 3 minuten met een nette melding. Het antwoord wordt met `textContent` getoond, nooit als HTML. Regels die beginnen met `Aantekening van Ben (blok [n]):` worden in een apart kader getoond, nooit als bijbeltekst.
+`vraag.js` vraagt elke 3 s `GET /api/antwoord?id=` en stopt na 10 minuten met een nette melding. Het antwoord wordt met `textContent` getoond, nooit als HTML. Regels die beginnen met `Aantekening van Ben (blok [n]):` worden in een apart kader getoond, nooit als bijbeltekst.
 
 ## KV en TTL
 - `DATA` (nieuwe namespace `studiebot-data`): alleen lezen, sleutels `v9/...`. De oude namespace `elohim-studiebijbel-data` wordt niet gebruikt. De code bevat geen `put`/`delete` op `DATA`; een test dwingt dat af.
@@ -40,7 +40,7 @@ Het widget-script komt van `challenges.cloudflare.com` (toegestaan in de CSP van
 ## Rate limit met gehasht IP
 Sleutel = SHA-256(`IP | endpoint | tijdvenster | RL_ZOUT`), ingekort tot 16 bytes. Het IP zelf wordt nergens opgeslagen of doorgestuurd.
 - `POST /api/vraag`: 5 per 10 minuten, teller in `VRAGEN_KV`.
-- `GET /api/antwoord`: 120 per 10 minuten, en `POST /api/antwoord`: 60 per minuut. Beide in het geheugen per Worker-isolate (best effort, bespaart KV-schrijfacties).
+- `GET /api/antwoord`: 300 per 10 minuten (10 min pollen elke 3 s = ca. 200, plus marge), en `POST /api/antwoord`: 60 per minuut. Beide in het geheugen per Worker-isolate (best effort, bespaart KV-schrijfacties).
 
 ## Logboek bij 022e
 De zin "Uw vraag en het antwoord worden zonder persoonsgegevens bewaard om de studiebijbel te verbeteren." klopt doordat **022e** een logboek bijhoudt van wat het via de webhook krijgt (`id`, `vraag`) en terugstuurt. De Worker zelf bewaart niets blijvend.

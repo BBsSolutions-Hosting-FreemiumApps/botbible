@@ -35,7 +35,7 @@ Niet in git: `node_modules/`, `.dev.vars`, `.wrangler/`, `wrangler.toml`, `kv-up
 
 ## Testen
 `npm test` bouwt `src/assets.js` en `dist/worker.js`, start de lokale server tegen `dist/worker.js` en draait drie testbestanden:
-- **test-vraag**: API, Turnstile, 401/404/413/429, privacy, polling en stoppen na 3 min, platte tekst, aanspreekvorm.
+- **test-vraag**: API, Turnstile, 401/404/413/429, privacy, polling en stoppen na 10 min, platte tekst, aanspreekvorm.
 - **test-site**: verzen, aantekening naast/onder het vers en visueel apart, zoeken op vers en woord, `{Boek h:v}`-links, de knop naar /vraag, geen horizontale scroll, geen JS-fouten.
 - **test-repo**:
   - geen machinepaden of sleutels;

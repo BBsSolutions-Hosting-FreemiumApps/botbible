@@ -2,7 +2,7 @@
 // Alle HTML/CSS/JS zit ingebouwd (src/assets.js, gemaakt door scripts/build-assets.mjs).
 // Bijbeldata komt ALLEEN-LEZEN uit KV-binding DATA (sleutels v9/...). Deze code schrijft nooit naar DATA.
 // Bindings / env (zie docs/deploy.md):
-//   DATA          KV  bestaande namespace elohim-studiebijbel-data (alleen lezen)
+//   DATA          KV  namespace studiebot-data met de v9-data (binding DATA, alleen lezen)
 //   VRAGEN_KV     KV  vragen/antwoorden met TTL 3600 + rate-limit-tellers
 //   vars:    VRAAGBOT_WEBHOOK_URL, SENDER_KEY_HEADER, TURNSTILE_SITEKEY
 //   secrets: TURNSTILE_SECRET, VRAAGBOT_SENDER_KEY, ANTWOORD_SLEUTEL, RL_ZOUT
@@ -20,7 +20,7 @@ const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f
 // Rate limits per endpoint: [max, venster in s, opslag]
 const LIMITS = {
   'vraag':        [5, 600, 'kv'],     // POST /api/vraag: 5 vragen per 10 min per (gehasht) IP
-  'antwoord-get': [120, 600, 'mem'],  // GET /api/antwoord: polling (60 per vraag), per isolate in geheugen
+  'antwoord-get': [300, 600, 'mem'],  // GET /api/antwoord: polling elke 3 s, max 10 min (~200 per vraag) + marge; per isolate in geheugen
   'antwoord-post':[60, 60, 'mem'],    // POST /api/antwoord: alleen vraagbot, extra rem
 };
 const SEC = { 'X-Content-Type-Options': 'nosniff', 'Referrer-Policy': 'no-referrer', 'X-Frame-Options': 'DENY' };
