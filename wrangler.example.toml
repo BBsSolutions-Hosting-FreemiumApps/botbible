@@ -1,0 +1,26 @@
+# VOORBEELD – alleen plekhouders. Maak een echte (lokale, ge-gitignorede) wrangler.toml met scripts/maak-wrangler.sh.
+# Let op: wrangler is NIET het deploypad; deploy gaat via de Cloudflare-API-upload (zie docs/deploy.md).
+name = "studiebot"
+main = "dist/worker.js"
+compatibility_date = "[COMPATIBILITY-DATUM]"
+workers_dev = false
+routes = [ { pattern = "studiebot.bbss.pro", custom_domain = true } ]   # zone: [ZONE-NAAM] (bbss.pro)
+
+[[kv_namespaces]]
+binding = "DATA"          # bestaande namespace elohim-studiebijbel-data, alleen lezen
+id = "[DATA-KV-ID]"
+
+[[kv_namespaces]]
+binding = "VRAGEN_KV"
+id = "[VRAGEN-KV-ID]"
+
+[vars]
+VRAAGBOT_WEBHOOK_URL = "[VRAAGBOT-WEBHOOK-URL]"
+SENDER_KEY_HEADER = "[SENDER-KEY-HEADER]"
+TURNSTILE_SITEKEY = "[TURNSTILE-SITEKEY]"
+
+# Secrets (nooit in dit bestand):
+#   TURNSTILE_SECRET = [TURNSTILE-SECRET]
+#   VRAAGBOT_SENDER_KEY = [VRAAGBOT-SENDER-KEY]
+#   ANTWOORD_SLEUTEL = [ANTWOORD-SLEUTEL]
+#   RL_ZOUT = [RL-ZOUT]

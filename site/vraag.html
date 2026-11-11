@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Stel een vraag – Elohim YHWH Studiebijbel 2026</title>
+<link rel="stylesheet" href="/vraag.css">
+<!-- Turnstile (Cloudflare). Sitekey is een plekhouder: [TURNSTILE-SITEKEY] -->
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+</head>
+<body>
+<a class="skip" href="#vraagVeld">Naar het vraagveld</a>
+<header id="top">
+  <h1><a href="/">Elohim YHWH Studiebijbel 2026</a></h1>
+</header>
+<main id="inhoud">
+  <h2>Stel een vraag over de studiebijbel</h2>
+  <p class="eerlijk" id="infoblok">ℹ️ Uw vraag wordt opgezocht in de studiebijbel. Lees de genoemde teksten altijd zelf na. Wij bewaren geen naam, e-mailadres of IP-adres. Uw vraag en het antwoord worden zonder persoonsgegevens bewaard om de studiebijbel te verbeteren. Zet geen persoonlijke gegevens in uw vraag.</p>
+
+  <form id="vraagForm" novalidate>
+    <label for="vraagVeld">Uw vraag</label>
+    <textarea id="vraagVeld" name="vraag" rows="5" maxlength="500" required aria-describedby="teller vraagHulp"></textarea>
+    <div class="regel">
+      <span id="vraagHulp" class="uitleg">Maximaal 500 tekens.</span>
+      <span id="teller" class="uitleg" aria-live="polite">0 / 500</span>
+    </div>
+    <div class="cf-turnstile" data-sitekey="[TURNSTILE-SITEKEY]" data-language="nl"></div>
+    <button type="submit" id="vraagKnop" class="grote-knop">Vraag versturen</button>
+  </form>
+
+  <section id="uitvoer" aria-labelledby="uitvoerKop" hidden>
+    <h2 id="uitvoerKop" tabindex="-1">Antwoord</h2>
+    <p id="status" role="status" aria-live="polite"></p>
+    <div id="antwoord" aria-live="polite"></div>
+  </section>
+</main>
+<script src="/vraag.js"></script>
+</body>
+</html>
