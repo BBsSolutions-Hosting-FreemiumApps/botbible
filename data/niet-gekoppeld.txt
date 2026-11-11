@@ -1,0 +1,374 @@
+# Gegenereerd door scripts/build-data.mjs – niets hiervan is aangevuld of verzonnen
+VERSDELING Genesis 19:29 — 1 verzen in kop, 2 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Job 39:17 | Job 39:18 — 2 verzen in kop, 1 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Job 42:1 | Job 42:2 | Job 42:3 — 3 verzen in kop, 2 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Exodus 3:5 — 1 verzen in kop, 2 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Exodus 31:1 {{8/69}} | Exodus 31:2 | Exodus 31:3 | Exodus 31:4 {Exodus 35:30 — 4 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Exodus 39:33 | Exodus 39:34 | Exodus 39:35 | Exodus 39:36 | Exodus 39:37 | Exodus 39:38 | Exodus 39:39 | Exodus 39:41 — 8 verzen in kop, 7 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Exodus 39:40 — 1 verzen in kop, 2 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Leviticus 7:28 {{20/69}} [{Y9}] | Leviticus 7:29 [YW] | Leviticus 7:30 | Leviticus 7:31 | Leviticus 7:32 | Leviticus 7:33 | Leviticus 7:34 | Leviticus 7:35 | Leviticus 7:36 — 9 verzen in kop, 8 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Leviticus 23:23 {{38/69}} [{Y30}] | Leviticus 23:25 — 2 verzen in kop, 1 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Leviticus 23:24 [YW] — 1 verzen in kop, 2 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Leviticus 26:27 | Leviticus 26:28 | Leviticus 26:29 — 3 verzen in kop, 2 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Numeri 2:1 {{45/69}} [Y] | Numeri 2:2 [YW] | Numeri 2:3 | Numeri 2:4 — 4 verzen in kop, 2 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Numeri 27:15 | Numeri 27:16 — 2 verzen in kop, 1 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Deuteronomium 3:8 | Deuteronomium 3:9 | Deuteronomium 3:10 — 3 verzen in kop, 2 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Deuteronomium 31:24 [§] | Deuteronomium 31:25 | Deuteronomium 31:26 [§] — 3 verzen in kop, 2 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Deuteronomium 32:36 | Deuteronomium 32:37 | Deuteronomium 32:38 [Y] — 3 verzen in kop, 2 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Jozua 20:1 | Jozua 20:3 — 2 verzen in kop, 1 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Jozua 20:2 [Y] | Jozua 20:4 | Jozua 20:5 | Jozua 20:6 — 4 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING 1 Samu-el 25:14 | 1 Samu-el 25:15 | 1 Samu-el 25:16 | 1 Samu-el 25:17 — 4 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING 1 Samu-el 25:36 | 1 Samu-el 25:37s1 Samu-el 25:38 — 2 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING 1 Koningen 4:2 | 1 Koningen 4:3 | 1 Koningen 4:4 | 1 Koningen 4:5 | 1 Koningen 4:6 — 5 verzen in kop, 4 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING 2 Kronieken 2:11 — 1 verzen in kop, 6 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Jona 1:3 | Jona 1:4 | Jona 1:5 — 3 verzen in kop, 4 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Jona 2:1 [Jerobeam II] [14/20] | Jona 2:2 | Jona 2:3 | Jona 2:4 | Jona 2:5 | Jona 2:6 | Jona 2:7 | Jona 2:8 | Jona 2:9 — 9 verzen in kop, 7 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Amos 2:4 [Y] | Amos 2:5 — 2 verzen in kop, 1 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Amos 2:6 [Y] | Amos 2:7 | Amos 2:8 | Amos 2:9 | Amos 2:10 | Amos 2:11 — 6 verzen in kop, 2 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Hosea 10:1 | Hosea 10:2 | Hosea 10:3 | Hosea 10:4 | Hosea 10:5 | Hosea 10:6 | Hosea 10:7 | Hosea 10:8 | Hosea 10:9 | Hosea 10:10 | Hosea 10:11 — 11 verzen in kop, 4 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Jeremia 22:11 | Jeremia 22:12 > Want zo zegt YHWH van Sallum - de zoon van Josia - de koning van Juda - die na zijn vader Josia koning is geworden - die uit deze plaats vertrokken is Hij zal daar niet weer terugkeren | maar in de plaats waarheen men hem in ballingschap heeft gevoerd — 2 verzen in kop, 1 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Jesaja 7:7 [AY] | Jesaja 7:8 | Jesaja 7:9 — 3 verzen in kop, 4 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Jesaja 8:19 | Jesaja 8:20 | Jesaja 8 :21 | Jesaja 8 :22 — 2 verzen in kop, 4 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Jesaja 9:17 | Jesaja 9:18 [YZ/7-62/32-261] | Jesaja 9:19 | Jesaja 9:20 — 4 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Jesaja 3:16 | Jesaja 3:17 [Y] | Jesaja 3:18 | Jesaja 3:19 | Jesaja 3:20 | Jesaja 3:21 | Jesaja 3:22 | Jesaja 3:23 | Jesaja 3:24 | Jesaja 3:25 | Jesaja 3:26 — 11 verzen in kop, 10 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Jesaja 5:9 [YZ/14-62/39-261] | Jesaja 5:10 | Jesaja 5:11 | Jesaja 5:12 | Jesaja 5:13 | Jesaja 5:14 {Henoch 94:9} {{dag van slachting}} — 6 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Jesaja 11:10 | Jesaja 11:11 | Jesaja 11:12 | Jesaja 11:13 | Jesaja 11:14 | Jesaja 11:15 | Jesaja 11:16 — 7 verzen in kop, 6 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Jesaja 19:1 | Jesaja 19:2 | Jesaja 19:3 | Jesaja 19:4 [YZ/31-62/56-261] | Jesaja 19:5 | Jesaja 19:6 | Jesaja 19:7 | Jesaja 19:8 | Jesaja 19:9 | Jesaja 19:10 | Jesaja 19:11 | Jesaja 19:12 [YZ/32-62/57-261] | Jesaja 19:13 | Jesaja 19:14 | Jesaja 19:15 — 15 verzen in kop, 4 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING 2 Koningen 17:11 | 2 Koningen 17:12 — 2 verzen in kop, 1 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Jeremia 7:4 [Y] | Jeremia 7:5 | Jeremia 7:6 | Jeremia 7:7 | Jeremia 7:8 | Jeremia 7:9 | Jeremia 7:10 | Jeremia 7:11 — 8 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Jeremia 25:18 | Jeremia 25:19 | Jeremia 25:20 | Jeremia 25:21 | Jeremia 25:22 | Jeremia 25:23 | Jeremia 25:24 | Jeremia 25:25 | Jeremia 25:26 — 9 verzen in kop, 8 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Ezechi-el 1:4 | Ezechi-el 1:5 | Ezechi-el 1:6 | Ezechi-el 1:7 | Ezechi-el 1:8 | Ezechi-el 1:9 | Ezechi-el 1:10 | Ezechi-el 1:11 | Ezechi-el 1:12 | Ezechi-el 1:13 | Ezechi-el 1:14 — 11 verzen in kop, 10 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Ezechi-el 8:2 | Ezechi-el 8:3 | Ezechi-el 8:4 — 3 verzen in kop, 1 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Ezechi-el 23:5 | Ezechi-el 23:6 | Ezechi-el 23:7 | Ezechi-el 23:8 | Ezechi-el 23:9 | Ezechi-el 23:10 | Ezechi-el 23:11 — 7 verzen in kop, 2 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Ezechi-el 23:12 | Ezechi-el 23:13 | Ezechi-el 23:14 | Ezechi-el 23:15 | Ezechi-el 23:16 | Ezechi-el 23:17 | Ezechi-el 23:18 | Ezechi-el 23:19 | Ezechi-el 23:20 | Ezechi-el 23:21 — 10 verzen in kop, 1 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Jesaja 53:10 | Jesaja 53:11 | Jesaja 53:12 — 3 verzen in kop, 2 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Ezechi-el 38:17 [AY] | Ezechi-el 38:18 [38/39] > [Godspraak van Adonay YHWH] | Ezechi-el 38:19 | Ezechi-el 38:20 | Ezechi-el 38:21 | Ezechi-el 38:22 | Ezechi-el 38:23 — 7 verzen in kop, 2 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Ezechi-el 39:6 | Ezechi-el 39:7 | Ezechi-el 39:8 [39/39] > [Godspraak van Adonay YHWH] | Ezechi-el 39:9 | Ezechi-el 39:10 — 5 verzen in kop, 6 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Jeremia 43:8 [Y] | Jeremia 43:9 | Jeremia 43:10 [YZ/74-77/167-261] | Jeremia 43:11 | Jeremia 43:12 | Jeremia 43:13 — 6 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Ezechi-el 45:7 | Ezechi-el 45:8 | Ezechi-el 45:9 [AY] — 3 verzen in kop, 2 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Ezechi-el 47:13 [AY] | Ezechi-el 47:14 | Ezechi-el 47:15 | Ezechi-el 47:16 — 4 verzen in kop, 1 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Ezechi-el 47:17 — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Ezechi-el 48:9 — 1 verzen in kop, 2 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Jesaja 57:7 | Jesaja 57:8 | Jesaja 57:9 | Jesaja 57:10 | Jesaja 57:11 | Jesaja 57:12 | Jesaja 57:13 — 7 verzen in kop, 6 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Jesaja 57:14 | Jesaja 57:15 | Jesaja 57:16 | Jesaja 57:17 | Jesaja 57:18 | Jesaja 57:19 | Jesaja 57:20 | Jesaja 57:21 — 8 verzen in kop, 9 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Esther 2:5 | Esther 2:6 | Esther 2:7 — 3 verzen in kop, 1 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Zacharia 9:14 | Zacharia 9:15 [YZ/45-53/229-261] — 2 verzen in kop, 8 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING 2 Korinthie-ers 6:11 | 2 Korinthie-ers 6:12 | 2 | Korinthie-ers 6:13 — 2 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Romeinen 2:17 | Romeinen 2:18 | Romeinen 2:19 | Romeinen 2:20 | Romeinen 2:21 — 5 verzen in kop, 4 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING 1 Timotheus 6:13 | 1 Timotheus 6:14 | 1 Timotheus 6:15 | 1 Timotheus 6:16 — 4 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Jakobus 1:5 | Jakobus 1:6 | Jakobus 1:7 — 3 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 1:31 {Mattheus 8:15} {Lukas 4:39} [M/Mt/L] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 1:40 {Mattheus 8:2} [M/Mt] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 2:5 [MJ] {Mattheus 9:2} {Lukas 5:20} [M/Mt/L] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 2:8 [MJ] {Mattheus 9:4} {Lukas 5:22} [M/Mt/L] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 2:15 {Mattheus 9:10} {Lukas 5:29} [M/Mt/L] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 2:18 {Mattheus 9:14} {Lukas 5:33} [M/Mt/L] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 2:21 [MJ] {Mattheus 9:16} {Lukas 5:36} [M/Mt/L] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 2:23 {Mattheus 12:1} {Lukas 6:1} [M/Mt/L] — 1 verzen in kop, 7 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 3:1 {Mattheus 12:9} {Lukas 6:6} [M/Mt/L] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 3:4 [MJ] {Mattheus 12:11} {Lukas 6:9} [M/Mt/L] — 1 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 3:7 [Mk] | Markus 3:8 [Mk] | Markus 3:9 [Mk] — 3 verzen in kop, 7 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 3:13 {Lukas 6:12} [M/L] — 1 verzen in kop, 10 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 3:22 {Mattheus 12:24} {Lukas 11:15} [M/Mt/L] — 1 verzen in kop, 14 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 3:31 {Mattheus 12:46} [M/Mt] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 3:33 [MJ] {Mattheus 12:48} [M/Mt] — 1 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 4:5 [MJ]{Mattheus 13:5} {Lukas 8:6} [M/Mt/L] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 4:10 {Mattheus 13:10} {Lukas 8:9} [M/Mt/L] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 4:14 [MJ] {Mattheus 13:18} {Lukas 8:11} [M/Mt/L] — 1 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 4:18 [MJ] {Mattheus 13:22} {Lukas 8:14} [M/Mt/L] | Markus 4:19 [MJ] — 2 verzen in kop, 4 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 4:21 [MJ] {Lukas 8:16} [M/L] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 4:26 [MJ] [Mk] | Markus 4:27 [MJ] [Mk] | — 2 verzen in kop, 1 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 4:28 [MJ] [Mk] | Markus 4:29 [MJ] [Mk] — 2 verzen in kop, 4 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 4:30 [MJ] {Mattheus 13:31} [M/Mt] — 1 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 4:33 {Mattheus 13:34} [M/Mt] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 4:37 {Mattheus 8:24} {Lukas 8:23} [M/Mt/L] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 5:2 {Mattheus 8:28} {Lukas 8:27} [M/Mt/L] — 1 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 5:6 {Mattheus 8:29} {Lukas 8:28} [M/Mt/L] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 5:8 [MJ] {Lukas 8:29} [M/L] — 1 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 5:13 {Mattheus 8:32} {Lukas 8:33} [M/Mt/L] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 5:18 {Lukas 8:38} [M/L] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 5:25 {Mattheus 9:20} {Lukas 8:43} [M/Mt/L] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 5:32 {Lukas 8:46} [M/L] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 6:2 {Mattheus 13:54} [M/Mt] | Markus 6:3 {Mattheus 13:55-57} [M/Mt] — 2 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 6:7 {Mattheus 10:1} {Lukas 9:1} [M/Mt/L] — 1 verzen in kop, 11 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 6:21 {Mattheus 14:6} [M/Mt] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 6:35 {Mattheus 14:15} {Lukas 9:12} [M/Mt/L] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 6:48 {Mattheus 14:25} {Johannes 6:17} [M/Mt/J] — 1 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 6:54 {Mattheus 14:35} [M/Mt] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 7:1 {Mattheus 15:1} [M/Mt] — 1 verzen in kop, 9 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 7:7 [MJ] {Mattheus 15:9} [M/Mt] — 1 verzen in kop, 13 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 7:14 [MJ] {Mattheus 15:10} [M/Mt] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 7:18 [MJ] {Mattheus 15:16} [M/Mt] — 1 verzen in kop, 2 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 7:20 [MJ] {Mattheus 15:18} [M/Mt] — 1 verzen in kop, 7 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 7:24 {Mattheus 15:21} [M/Mt] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 7:33 [MJ] {Mattheus 15:31} [M/Mt] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 8:2 [MJ] {Mattheus 15:32} [M/Mt] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 8:8 {Mattheus 15:37} [M/Mt] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 8:22 [Mk] | Markus 8:23 [MJ] [Mk] — 2 verzen in kop, 7 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 8:27 [MJ] {Mattheus 16:13} {Lukas 9:18} [M/Mt/L] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 8:34 [MJ] {Mattheus 16:24} {Lukas 9:23} [M/Mt/L] — 1 verzen in kop, 7 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 9:2 {Mattheus 17:1-2} {Lukas 9:28} [M/Mt/L] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 9:7 {Mattheus 17:5} {Lukas 9:34-35} [M/Mt/L] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 9:17 {Mattheus 17:15} {Lukas 9:38} [M/Mt/L] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 9:43 [MJ] {Mattheus 18:8} [M/Mt] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 9:47 [MJ] {Mattheus 18:9} [M/Mt] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 10:11 [MJ] {Mattheus 19:9} [M/Mt] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 10:18 [MJ] {Mattheus 19:17} {Lukas 18:19} [M/Mt/L] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 10:30 [MJ] {Mattheus 19:29} [M/Mt] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 10:33 [MJ] {Mattheus 20:18} {Lukas 18:32} [M/Mt/L] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 10:39 — 1 verzen in kop, 2 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 10:41 {Mattheus 20:24} {Lukas 22:24} [M/Mt/L] — 1 verzen in kop, 7 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 11:2 [MJ] {Mattheus 21:2} {Lukas 19:30} [M/Mt/L] — 1 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 11:8 {Mattheus 21:8} {Lukas 19:36} {Johannes 12:12} [M/Mt/L/J] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 11:11 {Mattheus 21:17} [M/Mt] — 1 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 11:15 {Mattheus 21:12} {Lukas 19:45} {Johannes 2:14} [M/Mt/L/J] — 1 verzen in kop, 4 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 11:19 {Mattheus 21:17} [M/Mt] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 11:29 [MJ] {Mattheus 21:24} {Lukas 20:3} [M/Mt/L] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 11:32 {Mattheus 21:26} {Lukas 20:6} [M/Mt/L] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 12:1 [MJ] {Mattheus 21:33} {Lukas 20:9} [M/Mt/L] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 12:6 [MJ] {Mattheus 21:37} {Lukas 20:13} [M/Mt/L] — 1 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 12:10 [MJ] {Mattheus 21:42} {Lukas 20:17} [M/Mt/L] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 12:13 {Mattheus 22:15} {Lukas 20:20} [M/Mt/L] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 12:18 {Mattheus 22:23} {Lukas 20:27} [M/Mt/L] — 1 verzen in kop, 11 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 12:24 [MJ] {Mattheus 22:29} {Lukas 20:34} [M/Mt/L] — 1 verzen in kop, 9 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 12:28 {Mattheus 22:34-36} [M/Mt] — 1 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 12:35 [MJ] {Mattheus 22:41} {Lukas 20:41} [M/Mt/L] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 12:38 [MJ] {Mattheus 23:1-2} {Lukas 20:45} [M/Mt/L] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 12:41 {Lukas 21:1} [M/L] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 12:43 [MJ] {Lukas 21:3} [M/L] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 13:1 {Mattheus 24:1} {Lukas 21:5} [M/Mt/L] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 13:7 [MJ] {Mattheus 24:6} {Lukas 21:9} [M/Mt/L] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 13:14 [MJ] {Mattheus 24:15-16} {Lukas 21:20} [M/Mt/L] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 13:28 [MJ] {Mattheus 24:32} {Lukas 21:29} [M/Mt/L] — 1 verzen in kop, 7 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 13:33 [MJ] [Mk] | Markus 13:34 [MJ] [Mk] — 2 verzen in kop, 7 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 14:1 {Mattheus 26:1-4} {Lukas 22:1} [M/Mt/L] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 14:4 {Mattheus 26:8} [M/Mt] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 14:6 [MJ] {Mattheus 26:10} {Johannes 12:7} [M/Mt/J] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 14:8 [MJ] {Mattheus 26:12} [M/Mt] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 14:17 {Mattheus 26:20} {Lukas 22:14} {Johannes 13:2} [M/Mt/L/J] — 1 verzen in kop, 7 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 14:22 [MJ] {Mattheus 26:26} {Lukas 22:19} [M/Mt/L] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 14:26 {Mattheus 26:30} [M/Mt] — 1 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 14:29 {Mattheus 26:33} {Lukas 22:33} [M/Mt/L] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 14:37 [MJ] {Mattheus 26:40} {Lukas 22:45} [M/Mt/L] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 14:39 {Mattheus 26:42} [[-]] [M/Mt] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 14:41 [MJ] {Mattheus 26:44-45} [M/Mt] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 14:44 {Mattheus 26:48} [M/Mt] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 14:53 {Mattheus 26:57} {Lukas 22:54} {Johannes 18:12} [M/Mt/L/J] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 14:55 {Mattheus 26:59} [M/Mt] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 14:57 {Mattheus 26:61} [M/Mt] — 1 verzen in kop, 4 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 14:60 {Mattheus 26:62} [M/Mt] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 14:63 {Mattheus 26:65} [M/Mt] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 15:4 {Mattheus 27:13} [M/Mt] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 15:14 {Mattheus 27:22-23} [[-]] {Lukas 23:22} [M/Mt/L] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 15:17 {Mattheus 27:28} {Johannes 19:2} [M/Mt/J] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 16:12 {Lukas 24:15} [M/L] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Markus 16:15 [MJ] {Mattheus 28:19} [[-]] | Markus 16:16 [MJ] [Mk] — 2 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Openbaring 21:3 {Henoch 90:29} {{in het midden ervan}} {{8e week}} {Henoch 91:13} {{wonen}} | Openbaring 21:4 — 2 verzen in kop, 1 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 5:18 [MtJ] {Lukas 16:17} [Mt/L] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 5:27 [Mt] | Mattheus 5:28 [Mt] — 2 verzen in kop, 8 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 5:33 [Mt] | Mattheus 5:34 [Mt] | Mattheus 5:35 [Mt] — 3 verzen in kop, 6 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 5:38 [Mt] | Mattheus 5:39 [Mt] | Mattheus 5:40 [Mt] — 3 verzen in kop, 6 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 5:43 [Mt] | Mattheus 5:44 [Mt] | Mattheus 5:45 [Mt] — 3 verzen in kop, 9 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 6:5 [Mt] | Mattheus 6:6 [Mt] — 2 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 6:9 {Lukas 11:2} [Mt/L] | Mattheus 6:10 [Mt] — 2 verzen in kop, 7 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 6:28 {Lukas 12:26} [Mt/L] — 1 verzen in kop, 2 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 7:15 [Mt] | Mattheus 7:16 [Mt] | Mattheus 7:17 [Mt] — 3 verzen in kop, 7 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 7:24 [Mt] | Mattheus 7:25 [Mt] — 2 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 8:8 {Lukas 7:6-7} [Mt/L] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 9:27 [Mt] | Mattheus 9:28 [MtJ] [Mt] — 2 verzen in kop, 11 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 10:12 [MtJ] {Markus 6:10} {Lukas 9:4} {Lukas 10:5} [Mt/M/L] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 10:19 {Lukas 12:11-12} [Mt/L] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 10:29 {Lukas 12:6} [Mt/L] — 1 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 10:32 {Lukas 12:8} [Mt/L] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 10:34 {Lukas 12:51} [Mt/L] — 1 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 10:37 {Lukas 14:26} [Mt/L] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 11:2 {Lukas 7:18} [Mt/L] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 11:4 [MtJ] {Lukas 7:22} [Mt/L] — 1 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 11:7 [MtJ] {Lukas 7:24} [Mt/L] — 1 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 11:10 [MtJ] {Lukas 7:27} [Mt/L] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 11:12 [MtJ] [Mt] | Mattheus 11:13 [MtJ] [Mt] — 2 verzen in kop, 11 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 11:21 [MtJ] {Lukas 10:13} [Mt/L] — 1 verzen in kop, 7 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 12:5 [MtJ] [Mt] | Mattheus 12:6 [MtJ] [Mt] — 2 verzen in kop, 4 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 12:15 [Mt] | Mattheus 12:16 [Mt] — 2 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 12:27 [MtJ] {Lukas 11:19} [Mt/L] | Mattheus 12:28 [MtJ] {Lukas 11:20} [Mt/L] — 2 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 13:14 [MtJ] {Lukas 10:24} [Mt/L] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 13:20 [MtJ] {Markus 4:16} {Lukas 8:13} [Mt/M/L] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 13:37 [MtJ] [Mt] | Mattheus 13:38 [MtJ] [Mt] — 2 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 13:44 [MtJ] [Mt] | Mattheus 13:45 [MtJ] [Mt] — 2 verzen in kop, 11 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 14:3 {Markus 6:17} [Mt/M] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 14:6 {Markus 6:21} [Mt/M] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 14:9 {Markus 6:26} [Mt/M] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 17:14 {Markus 9:14} {Lukas 9:37} [Mt/M/L] — 1 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 17:20 [MtJ] {Markus 9:29} [Mt/M] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 18:12 [MtJ] {Lukas 15:4} [Mt/L] — 1 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 18:23 [MtJ] [Mt] | Mattheus 18:24 [MtJ] [Mt] | Mattheus 18:25 [MtJ] [Mt] — 3 verzen in kop, 17 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 19:5 [MtJ] {Markus 10:6-7} [Mt/M] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 19:8 [MtJ] {Markus 10:5} [Mt/M] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 20:26 [MtJ] {Markus 10:43} {Lukas 22:26} [Mt/M/L] — 1 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 21:6 {Markus 11:4} {Lukas 19:32} [Mt/M/L] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 23:6 [MtJ] {Markus 12:39} {Lukas 11:43} [Mt/M/L] — 1 verzen in kop, 4 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 23:15 [MtJ] [Mt] | Mattheus 23:16 [MtJ] [Mt] | Mattheus 23:17 [MtJ] [Mt] — 3 verzen in kop, 10 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 23:29 [MtJ] [Mt] | Mattheus 23:30 [MtJ] [Mt] | Mattheus 23:31 [MtJ] [Mt] — 3 verzen in kop, 6 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 24:38 [MtJ] {Lukas 17:27} [Mt/L] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 24:40 [MtJ] {Lukas 17:36} [Mt/L] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 24:50 [MtJ] {Lukas 12:46} [Mt/L] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 25:1 [MtJ] [Mt] | Mattheus 25:2 [MtJ] [Mt] | Mattheus 25:3 [MtJ] [Mt] — 3 verzen in kop, 17 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 25:24 [MtJ]{Lukas 19:20} [Mt/L] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 25:26 [MtJ] {Lukas 19:22} [Mt/L] — 1 verzen in kop, 9 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 25:32 [MtJ] [Mt] | Mattheus 25:33 [MtJ] [Mt] | Mattheus 25:34 [MtJ] [Mt] — 3 verzen in kop, 6 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 25:37 [MtJ] [Mt] | Mattheus 25:38 [MtJ] [Mt] — 2 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 25:41 [MtJ] [Mt] {Henoch 90:25} {{vuur afgrond}} — 1 verzen in kop, 9 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 26:3 {Markus 14:1} {Lukas 22:2} [Mt/M/L] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 26:6 {Markus 14:3} {Johannes 12:1-3} [Mt/M/J] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 26:14 {Markus 14:10} {Lukas 22:3-4} {Johannes 12:4} [Mt/M/L/J] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 26:59 {Markus 14:55} [Mt/M] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 26:67 {Markus 14:65} {Lukas 22:63} [Mt/M/L] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 27:28 {Markus 15:17} [Mt/M] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 27:35 {Markus 15:24} {Johannes 19:23} [Mt/M/J] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Mattheus 27:51 {Markus 15:38} {Lukas 23:45} [Mt/M/L] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Lukas 1:30 [EK] | Lukas 1:31 [EK] — 2 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Lukas 1:39 | Lukas 1:40 | Lukas 1:41 | Lukas 1:42 — 4 verzen in kop, 8 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Lukas 1:46 | Lukas 1:47 | Lukas 1:48 | Lukas 1:49 — 4 verzen in kop, 13 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Lukas 1:57 | Lukas 1:58 | Lukas 1:59 | Lukas 1:60 — 4 verzen in kop, 12 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Lukas 1:67 | Lukas 1:68 | Lukas 1:69 {Henoch 90:9} {{hoorns als macht}} — 3 verzen in kop, 11 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Lukas 2:10 [EK] | Lukas 2:11 [EK] | Lukas 2:12 [EK] — 3 verzen in kop, 1 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Lukas 2:15 | Lukas 2:16 | Lukas 2:17 — 3 verzen in kop, 7 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Lukas 3:4 {Mattheus 3:3} {Markus 1:2} {Johannes 1:23} [L/Mt/M/J] — 1 verzen in kop, 4 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Lukas 4:9 {Mattheus 4:5} [L/Mt/M] — 1 verzen in kop, 4 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Lukas 5:37 [LJ] {Mattheus 9:17} {Markus 2:22} [L/Mt/M] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Lukas 6:17 {Mattheus 5:1} [L/Mt/M] — 1 verzen in kop, 4 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Lukas 7:6 {Mattheus 8:8} [L/Mt] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Lukas 7:22 [LJ] {Mattheus 11:4} [L/Mt] — 1 verzen in kop, 2 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Lukas 7:37 {Markus 14:3} [L/M] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Lukas 11:2 [LJ] {Mattheus 6:9} [L/Mt] | Lukas 11:3 [LJ] {Mattheus 6:1} [L/Mt] — 2 verzen in kop, 4 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Lukas 11:49 [LJ] {Mattheus 23:34} [L/Mt] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Lukas 12:8 [LJ] {Mattheus 10:32 [L/Mt]} — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Lukas 13:18 [LJ] {Mattheus 13:31} [L/Mt] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Lukas 14:8 [LJ] | Lukas 14:9 [LJ] | Lukas 14:10 [LJ] — 3 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Lukas 15:5 [LJ] {Mattheus 18:13} [L/Mt] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Lukas 19:20 [LJ] {Mattheus 25:24} [L/Mt] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Lukas 19:22 [LJ] {Mattheus 25:26} [L/Mt] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Lukas 19:26 [LJ] {Mattheus 25:29} [L/Mt] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Lukas 20:21 {Mattheus 22:16} {Markus 12:14} [L/Mt/M] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Lukas 20:30 {Mattheus 22:26} {Markus 12:21} [L/Mt/M] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Lukas 20:42 [LJ] {Mattheus 22:43} {Markus 12:36} [L/Mt/M] — 1 verzen in kop, 2 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Lukas 20:46 [LJ] {Mattheus 23:5} {Markus 12:39} [L/Mt/M] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Lukas 21:10 [LJ] {Mattheus 24:7} {Markus 13:8} [L/Mt/M] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Lukas 21:21 [LJ] {Mattheus 24:16} {Markus 13:15} [L/Mt/M] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Lukas 21:23 [LJ] {Mattheus 24:19} {Markus 13:17} [L/Mt/M] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Lukas 22:63 {Mattheus 26:67} {Markus 14:65} [L/Mt/M] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Lukas 22:66 {Mattheus 27:1} {Markus 15:1} {Johannes 18:28} [L/Mt/M/J] — 1 verzen in kop, 4 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Lukas 23:28 [LJ] | Lukas 23:29 [LJ] — 2 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Lukas 23:50 {Mattheus 27:57} {Markus 15:43} {Johannes 19:38} [L/Mt/M/J] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Lukas 23:55 {Mattheus 28:1} {Markus 15:47} {Johannes 20:1} [L/Mt/M/J] — 1 verzen in kop, 4 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Lukas 24:8 {Mattheus 28:8} {Markus 16:9} [L/Mt/M] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Lukas 24:36 {{Mattheus 28:17}} {Markus 16:14} {Johannes 20:19} [L/Mt/M/J] — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Handelingen 2:14 | Handelingen 2:15 — 2 verzen in kop, 14 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Handelingen 2:29 | Handelingen 2:30 — 2 verzen in kop, 11 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Handelingen 2:41 | Handelingen 2:42 — 2 verzen in kop, 10 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Handelingen 3:11 | Handelingen 3:12 | Handelingen 3:13 | Handelingen 3:14 | Handelingen 3:15 | Handelingen 3:16 | Handelingen 3:17 | Handelingen 3:18 | Handelingen 3:19 | Handelingen 3:20 | Handelingen 3:21 | Handelingen 3:22 | Handelingen 3:23 | Handelingen 3:24 | Handelingen 3:25 [§] [Genesis 12:3] | Handelingen 3:26 — 16 verzen in kop, 2 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Handelingen 4:8 | Handelingen 4:9 | Handelingen 4:10 — 3 verzen in kop, 6 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Handelingen 4:13 | Handelingen 4:14 | Handelingen 4:15 — 3 verzen in kop, 6 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Handelingen 4:23 | Handelingen 4:24 | Handelingen 4:25 — 3 verzen in kop, 4 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Handelingen 5:34 | Handelingen 5:35 | Handelingen 5:36 — 3 verzen in kop, 7 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Handelingen 8:5 | Handelingen 8:6 | Handelingen 8:7 — 3 verzen in kop, 7 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Handelingen 8:20 | Handelingen 8:21 | Handelingen 8:22 — 3 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Handelingen 10:26 | Handelingen 10:27 — 2 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Handelingen 10:40 | Handelingen 10:41 — 2 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Handelingen 10:45 | Handelingen 10:46 — 2 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Handelingen 11:4 | Handelingen 11:5 — 2 verzen in kop, 22 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Handelingen 11:27 | Handelingen 11:28 — 2 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Handelingen 12:1 | Handelingen 12:2 — 2 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Handelingen 12:7 [EK] | Handelingen 12:8 [EK] — 2 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Handelingen 12:12 | Handelingen 12:13 — 2 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Handelingen 13:9 | Handelingen 13:10 | Handelingen 13:11 — 3 verzen in kop, 1 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Handelingen 13:17 | Handelingen 13:18 — 2 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Handelingen 13:30 | Handelingen 13:31 — 2 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Handelingen 13:36 | Handelingen 13:37 — 2 verzen in kop, 1 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Handelingen 14:14 | Handelingen 14:15 — 2 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Handelingen 14:24 | Handelingen 14:25 — 2 verzen in kop, 7 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Handelingen 15:7 | Handelingen 15:8 — 2 verzen in kop, 7 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Handelingen 15:13 | Handelingen 15:14 — 2 verzen in kop, 8 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Handelingen 15:23 | Handelingen 15:24 — 2 verzen in kop, 10 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Handelingen 15:30 | Handelingen 15:31 — 2 verzen in kop, 7 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Handelingen 16:9 | Handelingen 16:10 — 2 verzen in kop, 1 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Handelingen 16:14 | Handelingen 16:15 — 2 verzen in kop, 7 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Handelingen 16:25 | Handelingen 16:26 — 2 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Handelingen 17:2 | Handelingen 17:3 | Handelingen 17:4 — 3 verzen in kop, 2 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Handelingen 17:5 | Handelingen 17:6 — 2 verzen in kop, 7 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Handelingen 17:22 | Handelingen 17:23 — 2 verzen in kop, 1 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Handelingen 18:14 | Handelingen 18:15 — 2 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Handelingen 19:25 | Handelingen 19:26 | Handelingen 19:27 — 3 verzen in kop, 1 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Handelingen 19:30 | Handelingen 19:31 — 2 verzen in kop, 7 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Handelingen 19:35 | Handelingen 19:36 — 2 verzen in kop, 8 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Handelingen 20:17 | Handelingen 20:18 | Handelingen 20:19 — 3 verzen in kop, 14 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Handelingen 20:28 | Handelingen 20:29 | Handelingen 20:30 — 3 verzen in kop, 10 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Handelingen 21:5 | Handelingen 21:6 — 2 verzen in kop, 1 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Handelingen 21:20 | Handelingen 21:21 | Handelingen 21:22 — 3 verzen in kop, 7 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Handelingen 22:2 | Handelingen 22:3 | Handelingen 22:4 — 3 verzen in kop, 7 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Handelingen 22:8 [HJ] | Handelingen 22:9 — 2 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Handelingen 23:25 | Handelingen 23:26 | Handelingen 23:27 — 3 verzen in kop, 7 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Handelingen 24:2 | Handelingen 24:3 | Handelingen 24:4 — 3 verzen in kop, 9 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Handelingen 24:10 | Handelingen 24:11 | Handelingen 24:12 — 3 verzen in kop, 15 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Handelingen 25:14 | Handelingen 25:15 | Handelingen 25:16 — 3 verzen in kop, 10 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Handelingen 25:24 | Handelingen 25:25 — 2 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Handelingen 26:1 | Handelingen 26:2 | Handelingen 26:3 — 3 verzen in kop, 9 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Handelingen 26:12 | Handelingen 26:13 | Handelingen 26:14 — 3 verzen in kop, 15 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Handelingen 27:21 | Handelingen 27:22 | Handelingen 27:23 — 3 verzen in kop, 7 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Handelingen 28:17 | Handelingen 28:18 — 2 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Handelingen 28:24 | Handelingen 28:25 | Handelingen 28:26 — 3 verzen in kop, 7 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Johannes 1:6 {Mattheus 3:1} {Markus 1:4} {Lukas 3:3} — 1 verzen in kop, 4 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Johannes 1:26 {Mattheus 3:11} {Markus 1:7} {Lukas 3:15} {Johannes 1:15} — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Johannes 1:29 {Mattheus 3:13} {Markus 1:9} {Lukas 3:21} — 1 verzen in kop, 4 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Johannes 3:5 [JJ] | Johannes 3:6 [JJ] | Johannes 3:7 [JJ] — 3 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Johannes 3:16 [JJ] | Johannes 3:17 [JJ] | Johannes 3:18 [JJ] — 3 verzen in kop, 7 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Johannes 3:29 | Johannes 3:30 | Johannes 3:31 — 3 verzen in kop, 10 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Johannes 4:4 | Johannes 4:5 | Johannes 4:6 — 3 verzen in kop, 1 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Johannes 4:21 [JJ] | Johannes 4:22 [JJ] | Johannes 4:23 [JJ] — 3 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Johannes 4:34 [JJ] | Johannes 4:35 [JJ] | Johannes 4:36 [JJ] — 3 verzen in kop, 6 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Johannes 5:10 | Johannes 5:11 | Johannes 5:12 — 3 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Johannes 5:19 [JJ] | Johannes 5:20 [JJ] | Johannes 5:21 [JJ] — 3 verzen in kop, 6 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Johannes 5:33 [JJ] | Johannes 5:34 [JJ] | Johannes 5:35 [JJ] — 3 verzen in kop, 7 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Johannes 5:44 [JJ] | Johannes 5:45 [JJ] | Johannes 5:46 [JJ] — 3 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Johannes 6:35 [JJ] | Johannes 6:36 [JJ] | Johannes 6:37 [JJ] — 3 verzen in kop, 7 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Johannes 6:43 [JJ] | Johannes 6:44 [JJ] | Johannes 6:45 [JJ] — 3 verzen in kop, 11 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Johannes 6:53 [JJ] | Johannes 6:54 [JJ] | Johannes 6:55 [JJ] — 3 verzen in kop, 7 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Johannes 6:61 [JJ] | Johannes 6:62 [JJ] | Johannes 6:63 [JJ] — 3 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Johannes 7:16 [JJ] | Johannes 7:17 [JJ] | Johannes 7:18 [JJ] — 3 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Johannes 7:21 [JJ] | Johannes 7:22 [JJ] | Johannes 7:23 [JJ] — 3 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Johannes 8:14 [JJ] | Johannes 8:15 [JJ] | Johannes 8:16 [JJ] — 3 verzen in kop, 6 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Johannes 8:34 [JJ] | Johannes 8:35 [JJ] | Johannes 8:36 [JJ] — 3 verzen in kop, 6 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Johannes 8:42 [JJ] | Johannes 8:43 [JJ] | Johannes 8:44 [JJ] — 3 verzen in kop, 7 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Johannes 9:41 [JJ] | Johannes 10:1 [JJ] | Johannes 10:2 [JJ] — 3 verzen in kop, 7 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Johannes 10:7 [JJ] | Johannes 10:8 [JJ] | Johannes 10:9 [JJ] — 3 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Johannes 10:11 [JJ] | Johannes 10:12 [JJ] | Johannes 10:13 [JJ] — 3 verzen in kop, 9 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Johannes 10:27 [JJ] {Henoch 90:10} {{roepen}} | Johannes 10:28 [JJ] — 2 verzen in kop, 6 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Johannes 10:34 [JJ] | Johannes 10:35 [JJ] | Johannes 10:36 [JJ] — 3 verzen in kop, 7 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Johannes 12:4 {Mattheus 26:14} {Markus 14:10} — 1 verzen in kop, 4 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Johannes 12:7 [JJ] {Mattheus 26:10} {Markus 14:6} — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Johannes 12:23 [JJ] | Johannes 12:24 [JJ] | Johannes 12:25 [JJ] — 3 verzen in kop, 7 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Johannes 12:44 [JJ] | Johannes 12:45 [JJ] | Johannes 12:46 [JJ] — 3 verzen in kop, 9 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Johannes 13:2 {Mattheus 26:20} {Markus 14:17} {Lukas 22:14} — 1 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Johannes 13:12 [JJ] | Johannes 13:13 [JJ] | Johannes 13:14 [JJ] — 3 verzen in kop, 7 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Johannes 13:31 [JJ] | Johannes 13:32 [JJ] | Johannes 13:33 [JJ] — 3 verzen in kop, 6 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Johannes 13:38 [JJ] | Johannes 14:1 [JJ] | Johannes 14:2 [JJ] — 3 verzen in kop, 6 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Johannes 14:12 [JJ] | Johannes 14:13 [JJ] | Johannes 14:14 [JJ] — 3 verzen in kop, 13 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Johannes 14:23 [JJ] | Johannes 14:24 [JJ] | Johannes 14:25 [JJ] — 3 verzen in kop, 11 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Johannes 15:1 [JJ] | Johannes 15:2 [JJ] | Johannes 15:3 [JJ] — 3 verzen in kop, 10 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Johannes 15:9 [JJ] | Johannes 15:10 [JJ] | Johannes 15:11 [JJ] — 3 verzen in kop, 10 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Johannes 16:1 [JJ] | Johannes 16:2 [JJ] | Johannes 16:3 [JJ] — 3 verzen in kop, 5 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Johannes 16:5 [JJ] | Johannes 16:6 [JJ] | Johannes 16:7 [JJ] — 3 verzen in kop, 9 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Johannes 16:12 [JJ] | Johannes 16:13 [JJ] | Johannes 16:14 [JJ] — 3 verzen in kop, 6 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Johannes 17:1 [JJ] | Johannes 17:2 [JJ] | Johannes 17:3 [JJ] — 3 verzen in kop, 34 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Johannes 18:12 {Mattheus 26:57} {Markus 14:53} {Lukas 22:54} — 1 verzen in kop, 4 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Johannes 18:15 {Mattheus 26:58} {Markus 14:54} {Lukas 22:55} — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Johannes 18:26 {Mattheus 26:73} {Lukas 22:59} — 1 verzen in kop, 3 tekstdelen; hele tekst bij eerste vers gezet
+VERSDELING Johannes 20:3 | Johannes 20:4 | Johannes 20:5 — 3 verzen in kop, 6 tekstdelen; hele tekst bij eerste vers gezet
+AANTEKENING [514] niet gekoppeld: verwijzing "Psalm 34:1" (vers niet in bijbeltekst v9)
+AANTEKENING [517] niet gekoppeld: verwijzing "1 Samu-el 27:11" (vers niet in bijbeltekst v9)
+AANTEKENING [597] niet gekoppeld: verwijzing "Psalm 79:1" (vers niet in bijbeltekst v9)
+AANTEKENING [644] niet gekoppeld: verwijzing "2 Kronieken 7:12" (vers niet in bijbeltekst v9)
+AANTEKENING [647] niet gekoppeld: verwijzing "2 Kronieken 7:18" (vers niet in bijbeltekst v9)
+AANTEKENING [757] niet gekoppeld: verwijzing "Psalm 137:1" (vers niet in bijbeltekst v9)
+AANTEKENING [764] niet gekoppeld: verwijzing "Jesaja 22:20" (vers niet in bijbeltekst v9)
+AANTEKENING [1017] niet gekoppeld: verwijzing "Psalm 1:1" (vers niet in bijbeltekst v9)

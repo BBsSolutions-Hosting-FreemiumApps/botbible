@@ -1,0 +1,17 @@
+{
+  "name": "botbible",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Elohim YHWH Studiebijbel 2026 – site + vraagpagina als één Cloudflare Worker (assets ingebouwd, data in KV)",
+  "scripts": {
+    "build": "node scripts/build-assets.mjs && node scripts/bundle.mjs",
+    "kv-bulk": "node scripts/maak-kv-bulk.mjs",
+    "build:data": "node scripts/build-data.mjs",
+    "start": "npm run build && node test/local-server.mjs 8799",
+    "test": "bash test/run-all.sh"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.65.0"
+  }
+}

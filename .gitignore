@@ -1,0 +1,13 @@
+node_modules/
+.dev.vars
+.wrangler/
+wrangler.toml
+kv-upload/
+screenshots/
+test-uitvoer.txt
+*.tmp
+.env
+*.env
+test/server.log
+# Alleen dit ene sleutelbestand mag mee (privé repo, Bens OK 11-11-2026)
+!geheim/sleutels.env

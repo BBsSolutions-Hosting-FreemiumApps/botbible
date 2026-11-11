@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Elohim YHWH Studiebijbel 2026</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<a class="skip" href="#inhoud">Naar de inhoud</a>
+<header id="top">
+  <div class="balk">
+    <h1><a href="/">Elohim YHWH Studiebijbel 2026</a></h1>
+    <a class="vraagknop" href="/vraag">Stel een vraag over de tekst</a>
+  </div>
+  <form id="zoekForm" role="search" autocomplete="off">
+    <label for="zoekVeld">Zoek op vers of woord</label>
+    <div class="zoekrij">
+      <input id="zoekVeld" type="search" placeholder="bijv. Genesis 6:7 of genade" aria-describedby="zoekHulp">
+      <button type="submit">Zoek</button>
+    </div>
+    <span id="zoekHulp" class="uitleg">Typt u een verwijzing (Genesis 6:7), dan springt de site naar dat vers. Een woord geeft een lijst met treffers.</span>
+  </form>
+  <nav id="kiezer" aria-label="Boek en hoofdstuk kiezen">
+    <label for="boekKeuze">Boek</label>
+    <select id="boekKeuze"><option value="">Kies een boek…</option></select>
+    <label for="hstKeuze">Hoofdstuk</label>
+    <select id="hstKeuze" disabled><option value="">–</option></select>
+  </nav>
+</header>
+<main id="inhoud" tabindex="-1">
+  <p id="status" role="status" aria-live="polite">De studiebijbel wordt geladen…</p>
+  <section id="zoekResultaten" aria-live="polite" hidden></section>
+  <div id="pagina"></div>
+</main>
+<footer id="voet">
+  <p>Bijbeltekst: Elohim YHWH Studie-Bijbel 2026, © Jan Smit. Aantekeningen van Ben staan altijd apart en zijn geen bijbeltekst.</p>
+</footer>
+<script src="/app.js"></script>
+</body>
+</html>

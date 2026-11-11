@@ -1,0 +1,5 @@
+# Voorbeeld voor lokaal gebruik met wrangler dev. Kopieer naar .dev.vars (staat in .gitignore) en vul NEP- of testwaarden in.
+TURNSTILE_SECRET=[TURNSTILE-SECRET]
+VRAAGBOT_SENDER_KEY=[VRAAGBOT-SENDER-KEY]
+ANTWOORD_SLEUTEL=[ANTWOORD-SLEUTEL]
+RL_ZOUT=[RL-ZOUT]
