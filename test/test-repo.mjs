@@ -7,7 +7,10 @@ function check(naam, ok, info = '') { res.push((ok ? 'OK   ' : 'FOUT ') + naam +
 const SKIP = new Set(['node_modules', '.git', 'kv-upload', 'screenshots', 'test-uitvoer.txt', 'server.log', 'wrangler.toml', '.dev.vars']); // gitignored uitvoer
 function bestanden(d, rel = '') { let out = []; for (const e of fs.readdirSync(path.join(d, rel), { withFileTypes: true })) { if (SKIP.has(e.name)) continue; const r = path.join(rel, e.name); if (e.isDirectory()) out = out.concat(bestanden(d, r)); else out.push(r); } return out; }
 const alle = bestanden(ROOT);
-const tekst = alle.filter((f) => /\.(m?js|json|md|html|css|toml|sh|txt|example)$|^\.gitignore$|\.dev\.vars\.example$/.test(f) && f !== 'test/test-repo.mjs');
+// Uitzondering: ALLEEN het bewust meegecommitte sleutelbestand geheim/sleutels.env (privé repo, Bens OK 11-11-2026) wordt niet gescand.
+// Alle andere .env-bestanden worden wél gescand en laten de test falen als er sleutels in staan.
+const SLEUTELBESTAND = path.join('geheim', 'sleutels.env');
+const tekst = alle.filter((f) => /\.(m?js|json|md|html|css|toml|sh|txt|example|env)$|^\.gitignore$|\.dev\.vars\.example$/.test(f) && f !== 'test/test-repo.mjs' && f !== SLEUTELBESTAND);
 
 // 1. geen box-paden (dit testbestand zelf bevat de patronen en is uitgezonderd)
 const PAD = new RegExp(['/work' + 'space', '/home' + '/box'].join('|'));

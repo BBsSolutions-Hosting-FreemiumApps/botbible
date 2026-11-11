@@ -9,3 +9,5 @@ test-uitvoer.txt
 .env
 *.env
 test/server.log
+# Alleen dit ene sleutelbestand mag mee (privé repo, Bens OK 11-11-2026)
+!geheim/sleutels.env
